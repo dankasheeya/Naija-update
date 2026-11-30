@@ -1,0 +1,42 @@
+[
+  {
+    "id": "welcome",
+    "category": "Community",
+    "lang": "en",
+    "title": "Welcome to NAIJA UPDATE",
+    "excerpt": "A new home for useful stories, practical knowledge and fresh perspectives.",
+    "body": "NAIJA UPDATE brings together stories and information for readers across Nigeria and beyond. We publish explainers, lifestyle features, community stories and practical guides in English and Hausa. Our aim is simple: make useful information easier to find and understand. Check back for new articles and share topics you would like us to cover."
+  },
+  {
+    "id": "digital-safety",
+    "category": "Technology",
+    "lang": "en",
+    "title": "Simple ways to stay safer online",
+    "excerpt": "Build better digital habits with a few practical steps.",
+    "body": "Use a unique password for every important account and turn on two-step verification wherever it is available. Avoid opening unexpected links, even when they appear to come from someone you know. Check website addresses carefully before entering personal information. Keep your phone and apps updated, and never share one-time verification codes with callers or strangers."
+  },
+  {
+    "id": "budgeting",
+    "category": "Finance",
+    "lang": "en",
+    "title": "A practical starting point for personal budgeting",
+    "excerpt": "Know what comes in, what goes out and what matters most.",
+    "body": "Start by writing down your income and essential expenses. Separate needs from wants, set a realistic savings target and review your spending regularly. A budget is not a punishment; it is a tool that helps you make deliberate choices. If your income changes, update the plan rather than abandoning it."
+  },
+  {
+    "id": "lafiya",
+    "category": "Rayuwa",
+    "lang": "ha",
+    "title": "Hanyoyi masu sauƙi na kula da tsaro a intanet",
+    "excerpt": "Ƙananan matakai da za su taimaka wajen kare bayananka.",
+    "body": "Ka yi amfani da kalmar sirri mai ƙarfi kuma kada ka yi amfani da kalma ɗaya a dukkan asusunka. Ka kunna kariyar tabbatarwa ta matakai biyu idan akwai. Kada ka buɗe hanyoyin haɗi da ba ka sani ba, kuma kada ka ba kowa lambar sirrin tabbatarwa da aka aiko maka. Ka riƙa sabunta wayarka da manhajojinka."
+  },
+  {
+    "id": "kasafi",
+    "category": "Kuɗi",
+    "lang": "ha",
+    "title": "Yadda za ka fara tsara kasafin kuɗinka",
+    "excerpt": "Sanin abin da ke shigowa da abin da ke fita yana taimakawa.",
+    "body": "Da farko ka rubuta kuɗin da kake samu da abubuwan da kake kashewa. Ka ware muhimman buƙatu daga abubuwan da ba su zama dole ba. Ka tsara adadin da za ka ajiye idan hali ya ba da dama, sannan ka duba kashe-kashenka lokaci zuwa lokaci. Kasafi yana taimaka maka ka yanke shawara cikin natsuwa."
+  }
+]
